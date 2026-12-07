@@ -72,7 +72,7 @@ agent is doing or giving it unrestricted access.
 | Integration | `mcp/` | MCP server exposing the high-level `atlas_run` tool |
 | Storage | `db/` + PostgreSQL | Schema, users, tasks, approvals, logs, results and schedules |
 
-More views are available in the [Diagrams](Diagrams) folder: ER diagram, data-flow
+More views are available in the [Diagrams](Diagrams/README.md) folder: ER diagram, data-flow
 diagram, use-case diagram, class diagram, sequence diagram, state-transition diagram,
 activity diagram, component-deployment diagram, Gantt chart and architecture views.
 
