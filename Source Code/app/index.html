@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" class="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/png" href="/icon.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ATLAS</title>
+    <!-- ATLAS splash: paints before any JS loads and plays the intro clip
+         with sound (Electron: audible autoplay allowed, see electron/main.cjs).
+         The video src is resolved by Vite into dist/ at build time.
+         App.tsx holds the splash until the video finished AND the bridge is
+         up, then fades the splash out while the chat (#root) fades in. -->
+    <style>
+      #splash {
+        position: fixed;
+        inset: 0;
+        z-index: 9999;
+        background: #0a0a0b;
+        opacity: 1;
+        transition: opacity 1s ease;
+        overflow: hidden;
+      }
+      #splash.hide {
+        opacity: 0;
+        pointer-events: none;
+      }
+      #splash video {
+        position: absolute;
+        inset: 0;
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        transform: scale(1.1); /* 10% zoom; #splash clips the overflow */
+      }
+      /* Chat crossfades in as the splash leaves (body.chat-visible). */
+      #root {
+        opacity: 0;
+        transition: opacity 1.4s ease;
+      }
+      body.chat-visible #root {
+        opacity: 1;
+      }
+    </style>
+  </head>
+  <body>
+    <div id="root"></div>
+    <div id="splash" role="status" aria-label="Starting ATLAS">
+      <video src="../static/splash.mp4" autoplay playsinline preload="auto"></video>
+    </div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
