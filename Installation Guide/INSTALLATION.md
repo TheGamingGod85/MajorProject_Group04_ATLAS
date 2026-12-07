@@ -51,7 +51,7 @@ If you prefer pip instead of uv:
 python -m venv .venv
 # Windows: .venv\Scripts\activate
 # Linux:   source .venv/bin/activate
-pip install -r ..\Requirements.txt
+pip install -r ../Requirements.txt
 playwright install chrome
 ```
 
