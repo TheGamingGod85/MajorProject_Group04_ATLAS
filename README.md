@@ -221,9 +221,8 @@ approval policy, scheduling, chat isolation, MCP, core runtime and verification.
 | Aayushya Lakkadwala | 0827CS231008 | Backend Developer, Documentation |
 | Aharnish Bagchi | 0827CS231022 | AI/ML Developer, Documentation |
 
-**Project Guide:** Prof. Kavita Namdev, Assistant Professor, Department of CSE
-**Assistant Professor of Practice:** Mr. Pawan Parmar
-**Institution:** Acropolis Institute of Technology & Research, Indore
+**Project Guide:** Prof. Kavita Namdev, Assistant Professor, Department of CSE, Acropolis Institute of Technology & Research, Indore
+**Assistant Professor of Practice:** Mr. Pawan Parmar, Accenture
 
 ## Repository Monitoring
 
