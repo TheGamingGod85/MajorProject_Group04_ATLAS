@@ -1,9 +1,10 @@
 {
   "name": "major-browser-agent-ui",
   "private": true,
-  "version": "0.0.0",
+  "version": "1.0.0",
   "type": "module",
   "author": "TheGamingGod85 <The.gaming.god85@gmail.com>",
+  "description": "Autonomous Task & Localized Action System",
   "main": "electron/main.cjs",
   "trustedDependencies": ["electron"],
   "scripts": {
@@ -45,7 +46,9 @@
     "appId": "com.atlas.browser-agent",
     "productName": "ATLAS",
     "asar": false,
-    "output": "../release",
+    "directories": {
+      "output": "../release"
+    },
     "extraResources": [
       {
         "from": "../build/bridge",

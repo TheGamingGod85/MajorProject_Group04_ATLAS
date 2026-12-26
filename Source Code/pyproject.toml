@@ -1,6 +1,6 @@
 [project]
 name = "ATLAS"
-version = "0.1.0"
+version = "1.0.0"
 description = "Autonomous Task & Localized Action System"
 readme = "README.md"
 authors = [

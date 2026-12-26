@@ -95,6 +95,8 @@ def main() -> int:
             "--collect-all",
             "playwright",
             "--collect-all",
+            "cua_driver",
+            "--collect-all",
             "onnx_asr",
             "--collect-all",
             "onnxruntime",
